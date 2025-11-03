@@ -1,0 +1,5 @@
+Bill breakdown: 
+pie:                      ...$4.55 
+cake:                     ...$5.99 
+tip:                      ...$2.00
+total:                    ...$12.54
